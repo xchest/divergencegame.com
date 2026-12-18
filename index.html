@@ -13,8 +13,8 @@
   <meta property="og:image" content="https://divergencegame.com/assets/divergence-hero-cinema.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/divergence.v6.css">
-  <script src="assets/i18n.v6.js" defer></script>
+  <link rel="stylesheet" href="assets/divergence.v7.css">
+  <script src="assets/i18n.v7.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -49,10 +49,10 @@
             <span data-lang="cz">Zastaví lidstvo rostoucí AI — nebo se jí staneš?</span>
           </p>
           <div class="cta-row">
-            <button type="button" class="btn-play" data-open-trailer="assets/divergence-cinematic-v6.mp4" data-trailer-poster="assets/divergence-cinema-poster.jpg" data-trailer-title="DIVERGENCE — Cinematic (0:33)" data-trailer-title-cz="DIVERGENCE · ROZKOL — Filmová ukázka (0:33)">
+            <button type="button" class="btn-play" data-open-trailer="assets/divergence-cinematic-v7.mp4" data-trailer-poster="assets/divergence-cinema-poster.jpg" data-trailer-title="DIVERGENCE — Cinematic (0:33)" data-trailer-title-cz="DIVERGENCE · ROZKOL — Filmová ukázka (0:33)">
               ▶ <span data-lang="en">Cinematic</span><span data-lang="cz">Filmová ukázka</span>
             </button>
-            <button type="button" class="btn-ghost" data-open-trailer="assets/divergence-trailer-v6.mp4" data-trailer-poster="assets/divergence-hero-cinema.jpg" data-trailer-title="DIVERGENCE — Gameplay (0:16)" data-trailer-title-cz="DIVERGENCE · ROZKOL — Záběry ze hry (0:16)">
+            <button type="button" class="btn-ghost" data-open-trailer="assets/divergence-trailer-v7.mp4" data-trailer-poster="assets/divergence-hero-cinema.jpg" data-trailer-title="DIVERGENCE — Gameplay (0:16)" data-trailer-title-cz="DIVERGENCE · ROZKOL — Záběry ze hry (0:16)">
               ▶ <span data-lang="en">Gameplay</span><span data-lang="cz">Záběry ze hry</span>
             </button>
           </div>
@@ -99,17 +99,17 @@
         <div data-trailer-group>
           <div class="trailer-tabs-wrap">
             <div class="trailer-tabs" role="group" aria-label="Trailer type">
-              <button type="button" class="trailer-tab is-active" aria-pressed="true" data-trailer-switch data-src="assets/divergence-cinematic-v6.mp4" data-poster="assets/divergence-cinema-poster.jpg">
+              <button type="button" class="trailer-tab is-active" aria-pressed="true" data-trailer-switch data-src="assets/divergence-cinematic-v7.mp4" data-poster="assets/divergence-cinema-poster.jpg" data-title="DIVERGENCE — Cinematic (0:33)" data-title-cz="DIVERGENCE · ROZKOL — Filmová ukázka (0:33)">
                 <span data-lang="en">Cinematic</span><span data-lang="cz">Filmová ukázka</span>
               </button>
-              <button type="button" class="trailer-tab" aria-pressed="false" data-trailer-switch data-src="assets/divergence-trailer-v6.mp4" data-poster="assets/divergence-hero-cinema.jpg">
+              <button type="button" class="trailer-tab" aria-pressed="false" data-trailer-switch data-src="assets/divergence-trailer-v7.mp4" data-poster="assets/divergence-hero-cinema.jpg" data-title="DIVERGENCE — Gameplay (0:16)" data-title-cz="DIVERGENCE · ROZKOL — Záběry ze hry (0:16)">
                 <span data-lang="en">Gameplay</span><span data-lang="cz">Záběry ze hry</span>
               </button>
             </div>
           </div>
 
           <div class="cinema-box">
-            <video controls playsinline webkit-playsinline preload="metadata" poster="assets/divergence-cinema-poster.jpg" src="assets/divergence-cinematic-v6.mp4"></video>
+            <video controls playsinline webkit-playsinline preload="metadata" poster="assets/divergence-cinema-poster.jpg" src="assets/divergence-cinematic-v7.mp4"></video>
           </div>
         </div>
 
@@ -164,15 +164,15 @@
       </span>
     </div>
   </footer>
-  <div id="trailer-modal" class="trailer-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="trailer-modal-title">
-    <div class="trailer-modal-dialog">
-      <div class="trailer-modal-bar">
-        <span id="trailer-modal-title" style="font-weight:700;">Official Trailer</span>
-        <button type="button" class="trailer-modal-close" data-close-trailer>
+  <div id="landscape-stage" class="landscape-stage" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="landscape-stage-title">
+    <div class="landscape-stage-inner">
+      <div class="landscape-stage-bar">
+        <span id="landscape-stage-title" class="landscape-stage-title">Official Trailer</span>
+        <button type="button" class="landscape-stage-close" data-close-stage>
           <span data-lang="en">Close ✕</span><span data-lang="cz">Zavřít ✕</span>
         </button>
       </div>
-      <video id="trailer-modal-video" controls playsinline webkit-playsinline preload="auto"></video>
+      <video id="landscape-stage-video" controls playsinline webkit-playsinline preload="auto"></video>
     </div>
   </div>
   <div id="img-modal" class="trailer-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="img-modal-cap">
