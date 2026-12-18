@@ -30,6 +30,19 @@
     }
   }
 
+  function setVideoSource(vid, src, poster) {
+    if (!vid || !src) return;
+    if (poster) vid.setAttribute("poster", poster);
+    // Remove child <source> tags so vid.src is the single authoritative source across Chrome & Safari
+    var sources = vid.querySelectorAll("source");
+    for (var i = 0; i < sources.length; i++) {
+      sources[i].parentNode.removeChild(sources[i]);
+    }
+    vid.setAttribute("src", src);
+    vid.src = src;
+    vid.load();
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     var saved = "en";
     try {
@@ -87,14 +100,16 @@
           var isCz = document.documentElement.classList.contains("lang-cz");
           var title = (isCz && this.getAttribute("data-trailer-title-cz")) || this.getAttribute("data-trailer-title") || "Official Trailer";
           if (modalTitle) modalTitle.textContent = title;
-          if (poster) modalVideo.setAttribute("poster", poster);
-          modalVideo.setAttribute("src", src);
+          setVideoSource(modalVideo, src, poster);
           modalVideo.muted = false;
-          modalVideo.load();
           modal.classList.add("is-open");
           modal.setAttribute("aria-hidden", "false");
           var p = modalVideo.play();
-          if (p && p.catch) p.catch(function () {});
+          if (p && p.catch) {
+            p.catch(function () {
+              // If strict browser blocks unmuted autoplay, keep controls ready for immediate tap
+            });
+          }
         });
       }
       var closers = modal.querySelectorAll("[data-close-trailer]");
@@ -106,7 +121,7 @@
       });
     }
 
-    // Dual-trailer switcher (Cinematic vs Gameplay) — preserve playback if already active!
+    // Dual-trailer switcher (Cinematic vs Gameplay) — reliable across Chrome, Edge & iOS Safari
     var switchers = document.querySelectorAll("[data-trailer-switch]");
     for (var s = 0; s < switchers.length; s++) {
       switchers[s].addEventListener("click", function () {
@@ -123,14 +138,8 @@
         if (vid) {
           var src = this.getAttribute("data-src");
           var poster = this.getAttribute("data-poster");
-          var source = vid.querySelector("source");
-          var curSrc = source ? source.getAttribute("src") : vid.getAttribute("src");
-          if (curSrc === src) return;
           var wasPlaying = !vid.paused;
-          if (poster) vid.setAttribute("poster", poster);
-          if (source) source.setAttribute("src", src);
-          else vid.setAttribute("src", src);
-          vid.load();
+          setVideoSource(vid, src, poster);
           if (wasPlaying) {
             pauseOtherVideos(vid);
             var pr = vid.play();
