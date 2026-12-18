@@ -125,10 +125,17 @@
     var switchers = document.querySelectorAll("[data-trailer-switch]");
     for (var s = 0; s < switchers.length; s++) {
       switchers[s].addEventListener("click", function () {
-        if (this.classList.contains("is-active")) return;
         var group = this.closest("[data-trailer-group]");
         if (!group) return;
         var vid = group.querySelector("video");
+        if (this.classList.contains("is-active")) {
+          if (vid && vid.paused) {
+            pauseOtherVideos(vid);
+            var pa = vid.play();
+            if (pa && pa.catch) pa.catch(function () {});
+          }
+          return;
+        }
         var gbtns = group.querySelectorAll("[data-trailer-switch]");
         for (var b = 0; b < gbtns.length; b++) {
           var on = gbtns[b] === this;
@@ -138,13 +145,10 @@
         if (vid) {
           var src = this.getAttribute("data-src");
           var poster = this.getAttribute("data-poster");
-          var wasPlaying = !vid.paused;
           setVideoSource(vid, src, poster);
-          if (wasPlaying) {
-            pauseOtherVideos(vid);
-            var pr = vid.play();
-            if (pr && pr.catch) pr.catch(function () {});
-          }
+          pauseOtherVideos(vid);
+          var pr = vid.play();
+          if (pr && pr.catch) pr.catch(function () {});
         }
       });
     }
