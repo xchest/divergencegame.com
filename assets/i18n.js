@@ -21,6 +21,15 @@
     } catch (e) {}
   }
 
+  function pauseOtherVideos(exceptVid) {
+    var all = document.querySelectorAll("video");
+    for (var i = 0; i < all.length; i++) {
+      if (all[i] !== exceptVid && !all[i].paused) {
+        all[i].pause();
+      }
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     var saved = "en";
     try {
@@ -45,6 +54,14 @@
       });
     }
 
+    // Never allow two videos on the same page to play audio simultaneously
+    var allVids = document.querySelectorAll("video");
+    for (var v = 0; v < allVids.length; v++) {
+      allVids[v].addEventListener("play", function () {
+        pauseOtherVideos(this);
+      });
+    }
+
     // Trailer lightbox modal
     var modal = document.getElementById("trailer-modal");
     var modalVideo = document.getElementById("trailer-modal-video");
@@ -64,6 +81,7 @@
       for (var j = 0; j < triggers.length; j++) {
         triggers[j].addEventListener("click", function (e) {
           e.preventDefault();
+          pauseOtherVideos(modalVideo);
           var src = this.getAttribute("data-open-trailer");
           var poster = this.getAttribute("data-trailer-poster") || "";
           var isCz = document.documentElement.classList.contains("lang-cz");
@@ -72,6 +90,7 @@
           if (poster) modalVideo.setAttribute("poster", poster);
           modalVideo.setAttribute("src", src);
           modalVideo.muted = false;
+          modalVideo.load();
           modal.classList.add("is-open");
           modal.setAttribute("aria-hidden", "false");
           var p = modalVideo.play();
@@ -85,9 +104,79 @@
       modal.addEventListener("click", function (e) {
         if (e.target === modal) closeModal();
       });
-      document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape" && modal.classList.contains("is-open")) closeModal();
+    }
+
+    // Dual-trailer switcher (Cinematic vs Gameplay) — preserve playback if already active!
+    var switchers = document.querySelectorAll("[data-trailer-switch]");
+    for (var s = 0; s < switchers.length; s++) {
+      switchers[s].addEventListener("click", function () {
+        if (this.classList.contains("is-active")) return;
+        var group = this.closest("[data-trailer-group]");
+        if (!group) return;
+        var vid = group.querySelector("video");
+        var gbtns = group.querySelectorAll("[data-trailer-switch]");
+        for (var b = 0; b < gbtns.length; b++) {
+          var on = gbtns[b] === this;
+          gbtns[b].classList.toggle("is-active", on);
+          gbtns[b].setAttribute("aria-pressed", on ? "true" : "false");
+        }
+        if (vid) {
+          var src = this.getAttribute("data-src");
+          var poster = this.getAttribute("data-poster");
+          var source = vid.querySelector("source");
+          var curSrc = source ? source.getAttribute("src") : vid.getAttribute("src");
+          if (curSrc === src) return;
+          var wasPlaying = !vid.paused;
+          if (poster) vid.setAttribute("poster", poster);
+          if (source) source.setAttribute("src", src);
+          else vid.setAttribute("src", src);
+          vid.load();
+          if (wasPlaying) {
+            pauseOtherVideos(vid);
+            var pr = vid.play();
+            if (pr && pr.catch) pr.catch(function () {});
+          }
+        }
       });
     }
+
+    // Screenshot zoom lightbox
+    var imgModal = document.getElementById("img-modal");
+    var imgModalEl = document.getElementById("img-modal-pic");
+    var imgModalCap = document.getElementById("img-modal-cap");
+    function closeImgModal() {
+      if (!imgModal) return;
+      imgModal.classList.remove("is-open");
+      imgModal.setAttribute("aria-hidden", "true");
+    }
+    if (imgModal && imgModalEl) {
+      var zoomCards = document.querySelectorAll("[data-zoom-img]");
+      for (var z = 0; z < zoomCards.length; z++) {
+        zoomCards[z].addEventListener("click", function () {
+          var src = this.getAttribute("data-zoom-img");
+          var isCz = document.documentElement.classList.contains("lang-cz");
+          var cap = (isCz && this.getAttribute("data-zoom-cap-cz")) || this.getAttribute("data-zoom-cap") || "";
+          imgModalEl.setAttribute("src", src);
+          imgModalEl.setAttribute("alt", cap);
+          if (imgModalCap) imgModalCap.textContent = cap;
+          imgModal.classList.add("is-open");
+          imgModal.setAttribute("aria-hidden", "false");
+        });
+      }
+      var iclosers = imgModal.querySelectorAll("[data-close-img]");
+      for (var ic = 0; ic < iclosers.length; ic++) {
+        iclosers[ic].addEventListener("click", closeImgModal);
+      }
+      imgModal.addEventListener("click", function (e) {
+        if (e.target === imgModal) closeImgModal();
+      });
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        if (modal && modal.classList.contains("is-open")) closeModal();
+        if (imgModal && imgModal.classList.contains("is-open")) closeImgModal();
+      }
+    });
   });
 })();
