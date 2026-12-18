@@ -96,10 +96,10 @@ a:hover { color: #fff; }
 }
 .div-hero h1 {
   margin: 0 0 14px;
-  font-size: clamp(2.8rem, 7.5vw, 5.4rem);
-  font-weight: 800; line-height: 1.0;
-  letter-spacing: 0.24em; text-transform: uppercase;
-  padding-left: 0.24em;
+  font-size: clamp(2.05rem, 7.2vw, 5.4rem);
+  font-weight: 800; line-height: 1.02;
+  letter-spacing: clamp(0.08em, 1.4vw, 0.24em); text-transform: uppercase;
+  padding-left: clamp(0.08em, 1.4vw, 0.24em);
   color: #ffffff;
   text-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
 }
