@@ -342,10 +342,189 @@ img {
   overflow: hidden;
 }
 
-.game-media img {
+.game-media img,
+.game-media video {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+}
+
+.media-play-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(9, 13, 22, 0.86);
+  color: #f8fafc;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.media-play-btn:hover {
+  transform: scale(1.04);
+  border-color: var(--amber-bright);
+  background: rgba(15, 23, 42, 0.96);
+}
+
+.media-play-btn.cyan:hover {
+  border-color: var(--cyan);
+}
+
+.trailer-caption-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 16px;
+  background: rgba(9, 13, 22, 0.72);
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text-soft);
+}
+
+.trailer-caption-bar strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.trailer-stage {
+  margin-top: 26px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  background: #060911;
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.55);
+}
+
+.trailer-stage.cyan {
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.trailer-stage-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 18px;
+  background: rgba(15, 23, 42, 0.9);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.86rem;
+}
+
+.trailer-stage-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.trailer-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--amber-bright);
+  box-shadow: 0 0 10px var(--amber);
+}
+
+.trailer-stage.cyan .trailer-dot {
+  background: var(--cyan);
+  box-shadow: 0 0 10px var(--cyan);
+}
+
+.trailer-stage video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #050810;
+}
+
+.badge.coming-soon {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: rgba(245, 158, 11, 0.42);
+  color: var(--amber-bright);
+}
+
+.badge.coming-soon-cyan {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.42);
+  color: var(--cyan);
+}
+
+/* Trailer Lightbox Modal */
+.trailer-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(4, 7, 15, 0.88);
+  backdrop-filter: blur(12px);
+}
+
+.trailer-modal.is-open {
+  display: flex;
+}
+
+.trailer-modal-dialog {
+  width: 100%;
+  max-width: 980px;
+  background: #0b1120;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.7);
+}
+
+.trailer-modal-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.trailer-modal-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
+.trailer-modal-close {
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trailer-modal-close:hover {
+  border-color: var(--amber-bright);
+  color: var(--amber-bright);
+}
+
+.trailer-modal video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #000;
 }
 
 .status-pill {
@@ -510,6 +689,7 @@ img {
   width: 100%;
   border-collapse: collapse;
   margin-top: 12px;
+  table-layout: fixed;
 }
 
 .spec-table th,
@@ -518,6 +698,8 @@ img {
   padding: 12px 14px;
   border-bottom: 1px solid var(--border);
   font-size: 0.94rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .spec-table th {
