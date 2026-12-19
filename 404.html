@@ -1,26 +1,28 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>404 — Divergence</title><meta name="robots" content="noindex"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/divergence.v7.css"><script src="/assets/i18n.v7.js" defer></script></head>
-<body>  <header class="topbar-solid">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title data-cz="Stránka nenalezena — Divergence">Page not found — Divergence</title><meta name="robots" content="noindex"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/divergence.v8.css"><script src="/assets/i18n.v8.js" defer></script></head>
+<body>  <header id="site-header" class="topbar-solid">
     <div class="wrap nav-row">
       <a class="brand" href="/">
-        <img src="/assets/favicon.svg" alt="DIVERGENCE">
+        <img src="/assets/favicon.svg" width="28" height="28" alt="">
         <span>DIVERGENCE</span>
       </a>
-      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false">Menu</button>
-      <nav class="nav-links" aria-label="Primary">
+      <a class="menu-toggle menu-fallback" href="#site-menu" aria-controls="site-menu">Menu</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-controls="site-menu" aria-expanded="false">Menu</button>
+      <nav class="nav-links" id="site-menu" aria-label="Main menu" data-label-cz="Hlavní navigace">
         <a href="/"><span data-lang="en">Game</span><span data-lang="cz">Hra</span></a>
         <a href="https://azimgame.com/">AZIM Games</a>
         <a href="https://chronotowngame.com/">ChronoTown</a>
         <a href="/support/"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a>
         <a href="/privacy/"><span data-lang="en">Privacy</span><span data-lang="cz">Soukromí</span></a>
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn is-active" data-set-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-set-lang="cz">CZ</button>
+        <a class="menu-fallback" href="#site-header">Close menu</a>
+        <div class="lang-switch" role="group" aria-label="Language" data-label-cz="Jazyk">
+          <button type="button" class="lang-btn is-active" data-set-lang="en" lang="en" aria-label="EN – English" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="cz" lang="cs" aria-label="CZ – Čeština" aria-pressed="false">CZ</button>
         </div>
       </nav>
     </div>
-  </header><main style="padding:120px 24px;text-align:center;"><h1>404</h1><p><span data-lang="en">Page not found.</span><span data-lang="cz">Stránka nenalezena.</span></p><p><a href="/">← Home</a></p></main>  <footer class="mini-footer">
+  </header><main style="padding:120px 24px;text-align:center;"><h1>404</h1><p><span data-lang="en">Page not found.</span><span data-lang="cz">Stránka nenalezena.</span></p><p><a href="/"><span data-lang="en">← Home</span><span data-lang="cz">← Zpět na úvod</span></a></p></main>  <footer class="mini-footer">
     <div class="wrap mini-footer-row">
-      <span>&copy; 2026 AZIM Games · AZIM TRADE CZ s.r.o. · Prague</span>
+      <span>&copy; 2026 AZIM Games · AZIM TRADE CZ s.r.o. · <span data-lang="en">Prague</span><span data-lang="cz">Praha</span></span>
       <span>
         <a href="https://azimgame.com/">AZIM Games</a> ·
         <a href="/support/"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a> ·

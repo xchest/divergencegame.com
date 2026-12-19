@@ -3,36 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support & Contact — Divergence</title>
+  <title data-cz="Podpora a kontakt — Divergence">Support &amp; Contact — Divergence</title>
+
   <meta name="description" content="Player support, launch updates, and EU DSA trader contact for Divergence / AZIM Games.">
   <link rel="canonical" href="https://divergencegame.com/support/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Support & Contact — Divergence">
+  <meta property="og:title" content="Support &amp; Contact — Divergence">
   <meta property="og:description" content="Player support, launch updates, and EU DSA trader contact for Divergence / AZIM Games.">
   <meta property="og:url" content="https://divergencegame.com/support/">
   <meta property="og:image" content="https://divergencegame.com/assets/divergence-hero-cinema.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/divergence.v7.css">
-  <script src="../assets/i18n.v7.js" defer></script>
+  <link rel="stylesheet" href="../assets/divergence.v8.css">
+  <script src="../assets/i18n.v8.js" defer></script>
 </head>
 <body>
-  <header class="topbar-solid">
+  <header id="site-header" class="topbar-solid">
     <div class="wrap nav-row">
       <a class="brand" href="../">
-        <img src="../assets/favicon.svg" alt="DIVERGENCE">
+        <img src="../assets/favicon.svg" width="28" height="28" alt="">
         <span>DIVERGENCE</span>
       </a>
-      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false">Menu</button>
-      <nav class="nav-links" aria-label="Primary">
+      <a class="menu-toggle menu-fallback" href="#site-menu" aria-controls="site-menu">Menu</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-controls="site-menu" aria-expanded="false">Menu</button>
+      <nav class="nav-links" id="site-menu" aria-label="Main menu" data-label-cz="Hlavní navigace">
         <a href="../"><span data-lang="en">Game</span><span data-lang="cz">Hra</span></a>
         <a href="https://azimgame.com/">AZIM Games</a>
         <a href="https://chronotowngame.com/">ChronoTown</a>
-        <a href="../support/" class="active"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a>
+        <a href="../support/" class="active" aria-current="page"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a>
         <a href="../privacy/"><span data-lang="en">Privacy</span><span data-lang="cz">Soukromí</span></a>
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn is-active" data-set-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-set-lang="cz">CZ</button>
+        <a class="menu-fallback" href="#site-header">Close menu</a>
+        <div class="lang-switch" role="group" aria-label="Language" data-label-cz="Jazyk">
+          <button type="button" class="lang-btn is-active" data-set-lang="en" lang="en" aria-label="EN – English" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="cz" lang="cs" aria-label="CZ – Čeština" aria-pressed="false">CZ</button>
         </div>
       </nav>
     </div>
@@ -41,8 +44,8 @@
     <section class="legal-hero">
       <div class="wrap">
         <p style="margin:0;opacity:0.7;font-size:0.86rem;"><a href="../">Divergence</a> / <span data-lang="en">Support</span><span data-lang="cz">Podpora</span></p>
-        <h1><span data-lang="en">Support &amp; Launch Updates</span><span data-lang="cz">Podpora a novinky k vydání</span></h1>
-        <p style="margin:0;opacity:0.85;"><span data-lang="en">Direct contact for players, press, and store compliance.</span><span data-lang="cz">Přímý kontakt pro hráče, novináře a obchody.</span></p>
+        <h1><span data-lang="en">Player support</span><span data-lang="cz">Podpora hráčů</span></h1>
+        <p><span data-lang="en">For help, include the game, your device, the version and what happened.</span><span data-lang="cz">Pro rychlejší vyřízení uveďte hru, zařízení, verzi a popis problému.</span></p>
       </div>
     </section>
     <section style="padding:48px 0;">
@@ -50,22 +53,22 @@
         <div class="prose-card">
           <h2><span data-lang="en">Direct Contact</span><span data-lang="cz">Přímý kontakt</span></h2>
           <table class="spec-table">
-            <tr><th>Email</th><td><a href="mailto:alesp@azimgroup.cz">alesp@azimgroup.cz</a></td></tr>
+            <tr><th>E-mail</th><td><a href="mailto:alesp@azimgroup.cz">alesp@azimgroup.cz</a></td></tr>
             <tr><th><span data-lang="en">Phone</span><span data-lang="cz">Telefon</span></th><td><a href="tel:+420724131024">+420 724 131 024</a></td></tr>
             <tr><th><span data-lang="en">Websites</span><span data-lang="cz">Weby</span></th><td><a href="https://azimgame.com/">azimgame.com</a> · <a href="https://chronotowngame.com/">chronotowngame.com</a> · <a href="https://divergencegame.com/">divergencegame.com</a></td></tr>
             <tr><th><span data-lang="en">Response time</span><span data-lang="cz">Odezva</span></th><td><span data-lang="en">1–2 business days</span><span data-lang="cz">1–2 pracovní dny</span></td></tr>
           </table>
-          <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;">
-            <a class="btn-play" href="mailto:alesp@azimgroup.cz?subject=Divergence%20Launch%20Notification"><span data-lang="en">Notify Me at Launch</span><span data-lang="cz">Upozornit při vydání</span></a>
-          </div>
+          <p><a href="../privacy/#deletion"><span data-lang="en">Request data deletion</span><span data-lang="cz">Požádat o výmaz údajů</span></a></p>
+          <a class="btn-play" href="mailto:alesp@azimgroup.cz?subject=Divergence%20Launch%20Notification"><span data-lang="en">Request a launch email</span><span data-lang="cz">Požádat o zprávu při vydání</span></a>
+          <p class="notify-note"><span data-lang="en">Opens your email app. Send the message to request the alert, or write directly to alesp@azimgroup.cz.</span><span data-lang="cz">Otevře se e-mailová aplikace. Žádost potvrďte odesláním zprávy nebo napište přímo na alesp@azimgroup.cz.</span></p>
         </div>
         <div id="legal" class="prose-card">
           <h2><span data-lang="en">Legal &amp; EU DSA Trader Information</span><span data-lang="cz">Právní údaje a EU DSA</span></h2>
           <table class="spec-table">
             <tr><th><span data-lang="en">Legal Entity</span><span data-lang="cz">Společnost</span></th><td>AZIM TRADE CZ s.r.o.</td></tr>
-            <tr><th><span data-lang="en">Registered Address</span><span data-lang="cz">Sídlo</span></th><td>Husinecká 903/10, Žižkov, 130 00 Praha 3, Czech Republic</td></tr>
+            <tr><th><span data-lang="en">Registered Address</span><span data-lang="cz">Sídlo</span></th><td>Husinecká 903/10, Žižkov, 130 00 Praha 3, <span data-lang="en">Czech Republic</span><span data-lang="cz">Česká republika</span></td></tr>
             <tr><th>IČO / DIČ</th><td>24272183 / CZ24272183</td></tr>
-            <tr><th><span data-lang="en">Commercial Register</span><span data-lang="cz">Obchodní rejstřík</span></th><td>Municipal Court in Prague, Section C, Insert 199492</td></tr>
+            <tr><th><span data-lang="en">Commercial Register</span><span data-lang="cz">Obchodní rejstřík</span></th><td><span data-lang="en">Municipal Court in Prague, Section C, Insert 199492</span><span data-lang="cz">Městský soud v Praze, oddíl C, vložka 199492</span></td></tr>
             <tr><th><span data-lang="en">Managing Director</span><span data-lang="cz">Jednatel</span></th><td>Aleš Procházka</td></tr>
           </table>
         </div>
@@ -74,7 +77,7 @@
   </main>
   <footer class="mini-footer">
     <div class="wrap mini-footer-row">
-      <span>&copy; 2026 AZIM Games · AZIM TRADE CZ s.r.o. · Prague</span>
+      <span>&copy; 2026 AZIM Games · AZIM TRADE CZ s.r.o. · <span data-lang="en">Prague</span><span data-lang="cz">Praha</span></span>
       <span>
         <a href="https://azimgame.com/">AZIM Games</a> ·
         <a href="./"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a> ·
