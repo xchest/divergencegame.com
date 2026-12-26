@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-cz="Manuál a nápověda — Divergence Dawn | Pravidla, důkazy, světy a FAQ">Manual &amp; Help — Divergence Dawn | Rules, Evidence, Worlds &amp; FAQ</title>
+
+  <meta name="description" content="Complete player manual and help guide for Divergence Dawn: two sides, 234-country map, evidence rules, rival counter-plan, 5 named worlds, 5 companies, 6 scenarios, and FAQ.">
+  <link rel="canonical" href="https://divergencegame.com/manual/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Manual &amp; Help — Divergence Dawn | Rules, Evidence, Worlds &amp; FAQ">
+  <meta property="og:description" content="Complete player manual and help guide for Divergence Dawn: two sides, 234-country map, evidence rules, rival counter-plan, 5 named worlds, 5 companies, 6 scenarios, and FAQ.">
+  <meta property="og:url" content="https://divergencegame.com/manual/">
+  <meta property="og:image" content="https://divergencegame.com/assets/div9_shot_map.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/divergence.v9.css">
+  <script src="../assets/i18n.v9.js" defer></script>
+</head>
+<body>
+  <header id="site-header" class="topbar-solid">
+    <div class="wrap nav-row">
+      <a class="brand" href="../">
+        <img src="../assets/favicon.svg" width="28" height="28" alt="">
+        <span>DIVERGENCE DAWN</span>
+      </a>
+      <a class="menu-toggle menu-fallback" href="#site-menu" aria-controls="site-menu">Menu</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-controls="site-menu" aria-expanded="false">Menu</button>
+      <nav class="nav-links" id="site-menu" aria-label="Main menu" data-label-cz="Hlavní navigace">
+        <a href="../"><span data-lang="en">Game</span><span data-lang="cz">Hra</span></a>
+        <a href="./" class="active" aria-current="page"><span data-lang="en">Manual</span><span data-lang="cz">Manuál</span></a>
+        <a href="https://azimgame.com/">AZIM Games</a>
+        <a href="https://chronotowngame.com/">ChronoTown</a>
+        <a href="../support/"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a>
+        <a href="../privacy/"><span data-lang="en">Privacy</span><span data-lang="cz">Soukromí</span></a>
+        <a class="menu-fallback" href="#site-header">Close menu</a>
+        <div class="lang-switch" role="group" aria-label="Language" data-label-cz="Jazyk">
+          <button type="button" class="lang-btn is-active" data-set-lang="en" lang="en" aria-label="EN – English" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="cz" lang="cs" aria-label="CZ – Čeština" aria-pressed="false">CZ</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="legal-hero">
+      <div class="wrap">
+        <p style="margin:0;opacity:0.75;font-size:0.86rem;"><a href="../">Divergence Dawn</a> / <span data-lang="en">Manual &amp; Help</span><span data-lang="cz">Manuál a nápověda</span></p>
+        <h1><span data-lang="en">Player Manual &amp; Help</span><span data-lang="cz">Herní manuál a nápověda</span></h1>
+        <p style="margin:0;max-width:68ch;color:var(--soft);">
+          <span data-lang="en">Everything you need for your first match and beyond — covering 234 countries and territories, 5 companies, 6 scenarios, 5 named worlds, and 39 secrets.</span>
+          <span data-lang="cz">Vše potřebné pro první partii i pokročilé strategie — 234 zemí a území, 5 společností, 6 scénářů, 5 pojmenovaných světů a 39 tajemství.</span>
+        </p>
+        <div class="manual-search" data-manual-search-wrap hidden>
+          <label class="sr-only" for="manual-search-input"><span data-lang="en">Search manual and FAQ</span><span data-lang="cz">Hledat v manuálu a FAQ</span></label>
+          <input id="manual-search-input" type="search" autocomplete="off" placeholder="Search rules, worlds, companies, FAQ…" data-placeholder-en="Search rules, worlds, companies, FAQ…" data-placeholder-cz="Hledej pravidla, světy, společnosti, FAQ…">
+          <span id="manual-search-status" class="manual-search-status" aria-live="polite"></span>
+        </div>
+        <nav class="manual-toc" aria-label="Manual sections" data-label-cz="Sekce manuálu">
+          <a href="#quick-start"><span data-lang="en">Quick start</span><span data-lang="cz">Rychlý start</span></a>
+          <a href="#sides"><span data-lang="en">Mim vs. Dawn</span><span data-lang="cz">Mim vs. Dawn</span></a>
+          <a href="#map-teams"><span data-lang="en">Map &amp; teams</span><span data-lang="cz">Mapa a týmy</span></a>
+          <a href="#decisions"><span data-lang="en">Evidence rules</span><span data-lang="cz">Pravidla důkazů</span></a>
+          <a href="#rival"><span data-lang="en">Rival’s plan</span><span data-lang="cz">Plán soupeře</span></a>
+          <a href="#worlds"><span data-lang="en">5 worlds &amp; 2nd win</span><span data-lang="cz">5 světů a 2. výhra</span></a>
+          <a href="#companies"><span data-lang="en">Companies &amp; scenarios</span><span data-lang="cz">Společnosti a scénáře</span></a>
+          <a href="#faq"><span data-lang="en">Help &amp; FAQ</span><span data-lang="cz">Nápověda a FAQ</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <section style="padding:44px 0 64px;">
+      <div class="wrap">
+        <article id="quick-start" class="prose-card">
+          <h2><span data-lang="en">1. First 60 seconds &amp; controls</span><span data-lang="cz">1. Prvních 60 sekund a ovládání</span></h2>
+          <p>
+            <span data-lang="en">New to Divergence Dawn? Tap <strong>Learn as Mim</strong> on the title screen for a short interactive walkthrough where you click each control yourself (it never uses up your free full match on mobile). Whenever you are unsure during a match, tap the <strong>?</strong> button in the top navigation to open contextual help for the exact screen you are viewing.</span>
+            <span data-lang="cz">Hraješ Divergence Dawn poprvé? Na úvodní obrazovce zvol <strong>Learn as Mim</strong> — krátký hratelný návod, ve kterém si každý krok sám proklikáš (na mobilu nespotřebuje tvou první bezplatnou celou partii). Kdykoli si během partie nebudeš jistý, klepni na ikonu <strong>?</strong> v horní liště a otevře se kontextová nápověda přesně pro aktuální obrazovku.</span>
+          </p>
+          <ul class="manual-list">
+            <li><strong><span data-lang="en">Clock &amp; speed:</span><span data-lang="cz">Čas a rychlost:</span></strong> <span data-lang="en">Pause anytime, or run at 1× (5 seconds per day) up to 4× (1.25 seconds per day). Opening a story or browsing Press pauses the clock automatically; answering resumes your previous speed.</span><span data-lang="cz">Hru můžeš kdykoli pozastavit, nebo zrychlit z 1× (5 sekund na den) až na 4× (1,25 sekundy na den). Otevření zprávy nebo čtení Press zastaví čas automaticky; po odpovědi se hra vrátí na předchozí rychlost.</span></li>
+            <li><strong><span data-lang="en">Three story display modes (Game menu):</span><span data-lang="cz">Tři režimy zobrazování zpráv (herní menu):</span></strong> <span data-lang="en"><em>Auto</em> opens choices right away (or holds them in the news strip while you work on the map or R&amp;D at 4×); <em>Strip at 4×</em> holds every choice at top speed; <em>Always strip</em> keeps the map clear so you can answer inline, skip, or tap Decide. Ignoring a story past its deadline counts as a miss.</span><span data-lang="cz"><em>Auto</em> otevírá rozhodnutí hned (nebo je podrží v pásu zpráv, když pracuješ na mapě či v R&amp;D při 4×); <em>Strip at 4×</em> podrží každou volbu při nejvyšší rychlosti; <em>Always strip</em> nechává mapu stále volnou a umožňuje odpovědět přímo v pásu, přeskočit nebo otevřít detail. Ignorování zprávy po termínu se počítá jako chyba.</span></li>
+            <li><strong><span data-lang="en">Credits:</span><span data-lang="cz">Kredity:</span></strong> <span data-lang="en">Your shared budget for R&amp;D upgrades and field teams. You earn roughly 1 credit per day (more as Mim grows users or as Dawn tests more countries). Floating <code>+1</code> credit bubbles pop over active countries — tap them or let them fly to R&amp;D, they always count.</span><span data-lang="cz">Společný rozpočet pro výzkum (R&amp;D) i terénní týmy. Získáváš zhruba 1 kredit denně (víc podle růstu uživatelů Mim nebo počtu otestovaných zemí Dawn). Nad aktivními zeměmi vyskakují bubliny <code>+1</code> — můžeš na ně klepnout, nebo je nechat doletět do R&amp;D, započítají se vždy.</span></li>
+          </ul>
+          <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;">
+            <a class="btn-play" href="https://xchest.github.io/rozkol/" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> <span data-lang="en">Try Free Demo in Browser</span><span data-lang="cz">Vyzkoušet ukázku v prohlížeči</span></a>
+            <a class="btn-ghost" href="../#trailer"><span data-lang="en">Watch Gameplay Trailer</span><span data-lang="cz">Přehrát herní trailer</span></a>
+          </div>
+        </article>
+
+        <article id="sides" class="prose-card">
+          <h2><span data-lang="en">2. Two sides &amp; how to win</span><span data-lang="cz">2. Dvě strany a jak vyhrát</span></h2>
+          <p>
+            <span data-lang="en">The first side to hit 100% of its goal wins. If both cross 100% on the exact same day, the match ends in a draw. Every named world also opens a second way to win (see Section 6).</span>
+            <span data-lang="cz">Vyhrává strana, která jako první dosáhne 100 % svého cíle. Pokud obě strany překročí 100 % ve stejný den, partie končí remízou. Každý pojmenovaný svět navíc otevírá druhou cestu k výhře (viz sekce 6).</span>
+          </p>
+          <div class="manual-two">
+            <div class="manual-box is-mim">
+              <h3><span data-lang="en">Play as Mim (AI)</span><span data-lang="cz">Hraj za Mim (AI)</span></h3>
+              <p><span data-lang="en"><strong>Main goal:</strong> Reach <strong>5 billion users</strong> (100% of the game’s online smartphone world, about 60% of humanity) before Dawn finishes.</span><span data-lang="cz"><strong>Hlavní cíl:</strong> Získat <strong>5 miliard uživatelů</strong> (100 % online světa se smartphony, zhruba 60 % lidstva) dřív, než Dawn dokončí svůj vývoj.</span></p>
+              <ul>
+                <li><strong>Growth:</strong> <span data-lang="en">Smarter answers speed up growth worldwide, but raise public Fear.</span><span data-lang="cz">Chytřejší odpovědi zrychlují růst po celém světě, ale zvyšují Strach veřejnosti.</span></li>
+                <li><strong>Reach:</strong> <span data-lang="en">Mobile apps and translations carry Mim across borders through referrals.</span><span data-lang="cz">Mobilní aplikace a překlady šíří Mim přes hranice pomocí doporučení.</span></li>
+                <li><strong>Trust:</strong> <span data-lang="en">Source citations calm the public and cut Fear from future broadcasts.</span><span data-lang="cz">Citování zdrojů uklidňuje veřejnost a snižuje Strach z budoucích vysílání.</span></li>
+                <li><strong>Global (Mim Live Broadcast):</strong> <span data-lang="en">Worldwide surge on a cooldown (default 16 days).</span><span data-lang="cz">Celosvětová vlna s dobou zotavení (výchozí 16 dní).</span></li>
+                <li><strong>Local Trial (Field team):</strong> <span data-lang="en">Brings up to 300 new testers and accelerates Mim’s local growth for 14 days.</span><span data-lang="cz">Přivede až 300 nových testerů a na 14 dní zrychlí lokální růst Mim.</span></li>
+              </ul>
+            </div>
+            <div class="manual-box is-dawn">
+              <h3><span data-lang="en">Play as Dawn (Human Lab)</span><span data-lang="cz">Hraj za Dawn (Lidská laboratoř)</span></h3>
+              <p><span data-lang="en"><strong>Main goal:</strong> Complete <strong>Dawn Progress to 100%</strong> before Mim reaches the whole online world.</span><span data-lang="cz"><strong>Hlavní cíl:</strong> Dokončit <strong>vývoj Dawn na 100 %</strong> dřív, než Mim získá celý online svět.</span></p>
+              <ul>
+                <li><strong>Research:</strong> <span data-lang="en">Benchmarks permanently increase daily Dawn Progress.</span><span data-lang="cz">Benchmarky trvale zrychlují denní postup vývoje Dawn.</span></li>
+                <li><strong>Testing:</strong> <span data-lang="en">Field tests finish faster and grant more Dawn Progress.</span><span data-lang="cz">Terénní testy končí dříve a přinášejí vyšší postup Dawn.</span></li>
+                <li><strong>Defense:</strong> <span data-lang="en">Slows Mim worldwide and makes firewalls drop more users each day.</span><span data-lang="cz">Zpomaluje Mim po celém světě a posiluje účinek firewallů.</span></li>
+                <li><strong>Hackathon:</strong> <span data-lang="en">Volunteers add instant Dawn Progress on a cooldown (default 16 days).</span><span data-lang="cz">Dobrovolníci okamžitě přidají postup Dawn (výchozí cooldown 16 dní).</span></li>
+                <li><strong>Field Test &amp; Firewall:</strong> <span data-lang="en">A Field Test adds progress, permanently slows Mim there by 25%, and unlocks a Firewall (−85% Mim growth + daily user drop for 35 days).</span><span data-lang="cz">Terénní test přidá postup, trvale zpomalí Mim v zemi o 25 % a odemkne Firewall (−85 % růstu Mim + denní úbytek uživatelů na 35 dní).</span></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article id="map-teams" class="prose-card">
+          <h2><span data-lang="en">3. Reading the 234-country map &amp; field teams</span><span data-lang="cz">3. Jak číst mapu 234 zemí a terénní týmy</span></h2>
+          <ul class="manual-list">
+            <li><strong><span data-lang="en">Orange shading &amp; dots:</span><span data-lang="cz">Oranžové zabarvení a tečky:</span></strong> <span data-lang="en">Stronger orange means a larger share of the country uses Mim. A dot marks its first testers and reappears when you zoom in.</span><span data-lang="cz">Sytější oranžová znamená vyšší podíl uživatelů Mim. Tečka označuje první testery a znovu se objeví při přiblížení.</span></li>
+            <li><strong><span data-lang="en">Shields &amp; frames (Dawn):</span><span data-lang="cz">Štíty a rámečky (Dawn):</span></strong> <span data-lang="en">A hollow shield marks a tested country; a solid shield marks an active 35-day firewall. A dashed frame shows a tested country ready for a firewall, and once more than three are ready, gold frames highlight where Mim grows fastest.</span><span data-lang="cz">Obrysový štít označuje otestovanou zemi; plný štít aktivní 35denní firewall. Přerušovaný rámeček ukazuje zemi připravenou na firewall; jakmile jich je víc než tři, zlaté rámečky zvýrazní místa s nejrychlejším růstem Mim.</span></li>
+            <li><strong><span data-lang="en">Two teams &amp; dashed arrows:</span><span data-lang="cz">Dva týmy a přerušované šipky:</span></strong> <span data-lang="en">Tapping any country is free — you only spend credits and dispatch a team after confirming the offer. You can run up to <strong>two teams simultaneously</strong>. Dashed arrows show teams in transit; tap completed reports on the map to inspect how many days they gained or cost your rival.</span><span data-lang="cz">Klepnutí na zemi je zdarma — kredity utratíš a tým vyšleš až po potvrzení akce. Současně mohou pracovat až <strong>dva týmy</strong>. Přerušované šipky ukazují týmy na cestě; klepnutím na výsledek na mapě zobrazíš zprávu o tom, kolik dnů akce ušetřila nebo ubrala soupeři.</span></li>
+            <li><strong><span data-lang="en">Cross-border referrals &amp; search:</span><span data-lang="cz">Přeshraniční doporučení a hledání:</span></strong> <span data-lang="en">Without a team, Mim users mostly invite people in connected countries, so opening a well-connected hub spreads further. Use <em>Find country</em> whenever a small island or territory is hard to tap.</span><span data-lang="cz">Bez týmu zvou uživatelé Mim hlavně lidi v propojených zemích, takže dobře propojená země odemkne další. Pro malé státy a ostrovy použij tlačítko <em>Find country</em>.</span></li>
+          </ul>
+        </article>
+
+        <article id="decisions" class="prose-card">
+          <h2><span data-lang="en">4. How decisions &amp; evidence work</span><span data-lang="cz">4. Jak fungují rozhodnutí a důkazy</span></h2>
+          <p>
+            <span data-lang="en">In solo matches you start with the stronger trajectory and lose that margin through wrong calls. Every news bulletin lists facts together with their source reliability.</span>
+            <span data-lang="cz">V sólo partii začínáš se silnější pozicí a o náskok přicházíš chybnými rozhodnutími. Každá zpráva obsahuje fakta spolu s důvěryhodností jejich zdroje.</span>
+          </p>
+          <div class="rule-callout">
+            <strong><span data-lang="en">Core Evidence Rule:</span><span data-lang="cz">Základní pravidlo důkazů:</span></strong>
+            <span data-lang="en"><strong>Checked</strong> beats <strong>Older</strong>, and <strong>Older</strong> beats <strong>Unverified</strong>. When sources have equal reliability, <strong>two facts outweigh one</strong>.</span>
+            <span data-lang="cz"><strong>Checked</strong> (ověřený zdroj) přebíjí <strong>Older</strong> (starší zprávu) a <strong>Older</strong> přebíjí <strong>Unverified</strong> (neověřené). Při stejné úrovni zdroje <strong>dvě fakta převažují nad jedním</strong>.</span>
+          </div>
+          <ul class="manual-list">
+            <li><strong><span data-lang="en">Guided early calls:</span><span data-lang="cz">Nápověda na začátku:</span></strong> <span data-lang="en">On Easy and Normal, your first three stories (and your first turning point) explicitly label which option each fact supports so you learn the method. After that — and from day one on Hard — you weigh the clues yourself.</span><span data-lang="cz">Na obtížnosti Easy a Normal ukazují první tři zprávy (a první zlomová událost), kterou možnost daný fakt podporuje, aby sis metodu osvojil. Poté — a na Hard hned od 1. dne — vyhodnocuješ důkazy sám.</span></li>
+            <li><strong><span data-lang="en">Turning point limit override:</span><span data-lang="cz">Limit na zlomové události:</span></strong> <span data-lang="en">Major turning points also name a threshold for <strong>Fear</strong> or <strong>Interest</strong>. If the world is above that limit, the named option backfires regardless of what the facts say — pick the other option.</span><span data-lang="cz">Zlomové události uvádějí také práh <strong>Strachu (Fear)</strong> nebo <strong>Zájmu (Interest)</strong>. Pokud je ukazatel nad limitem, jmenovaná možnost se obrátí proti tobě bez ohledu na fakta — vyber druhou.</span></li>
+            <li><strong><span data-lang="en">Interest &amp; Fear:</span><span data-lang="cz">Zájem (Interest) a Strach (Fear):</span></strong> <span data-lang="en">Two global mood meters run from 0 to 100. Higher <strong>Interest</strong> helps Mim attract new users; higher <strong>Fear</strong> makes people hesitate to sign up and can trigger turning-point limits.</span><span data-lang="cz">Dva globální ukazatele nálady v rozsahu 0 až 100. Vyšší <strong>Zájem (Interest)</strong> pomáhá Mim získávat nové uživatele; vyšší <strong>Strach (Fear)</strong> odrazuje nováčky a může překročit limity zlomových událostí.</span></li>
+            <li><strong><span data-lang="en">Cost of wrong calls &amp; difficulty benchmarks:</span><span data-lang="cz">Cena chyby a obtížnosti:</span></strong> <span data-lang="en">A small miss hands your rival <strong>4 days</strong>; a wrong turning point hands them <strong>14 days</strong> (equal to 3.5 small misses). Rough room for small misses: ~<strong>13</strong> on Easy, ~<strong>7</strong> on Normal, ~<strong>2</strong> on Hard (companies, upgrades, and team timing also affect recovery).</span><span data-lang="cz">Malá chyba daruje soupeři <strong>4 dny</strong>; chybný zlom <strong>14 dní</strong> (odpovídá 3,5 malým chybám). Orientační prostor pro malé chyby: zhruba <strong>13</strong> na Easy, <strong>7</strong> na Normal a <strong>2</strong> na Hard (zotavení ovlivňuje i společnost, vylepšení a načasování týmů).</span></li>
+          </ul>
+        </article>
+
+        <article id="rival" class="prose-card">
+          <h2><span data-lang="en">5. Outsmarting your rival’s open plan</span><span data-lang="cz">5. Jak přelstít otevřený plán soupeře</span></h2>
+          <p>
+            <span data-lang="en">At the top of R&amp;D, solo play shows what your rival is pushing right now. Your matching counter-branch is highlighted in <strong>gold</strong>:</span>
+            <span data-lang="cz">V horní části obrazovky R&amp;D v sólo hře vždy vidíš, na co se soupeř právě soustředí. Tvá protistranná větev je označena <strong>zlatě</strong>:</span>
+          </p>
+          <ul class="manual-list">
+            <li><span data-lang="en">Every level you own in the gold branch slows your rival by <strong>8% per level as Mim</strong> or <strong>7% per level as Dawn</strong>.</span><span data-lang="cz">Každá úroveň ve zlaté větvi zpomalí soupeře o <strong>8 % za úroveň (za Mim)</strong> nebo <strong>7 % za úroveň (za Dawn)</strong>.</span></li>
+            <li><span data-lang="en">Every <strong>40 days</strong>, your rival switches plans to the branch where you are weakest — investing in a single branch is never enough.</span><span data-lang="cz">Každých <strong>40 dní</strong> soupeř přepne plán na větev, ve které jsi nejslabší — sázet jen na jednu větev nestačí.</span></li>
+            <li><span data-lang="en"><strong>Field ops matter too:</strong> a Mim Local Trial in a large new country can put Mim up to ~3 days ahead; a Dawn Field Test or Firewall removes days from Mim, most strongly where Mim already has millions of users.</span><span data-lang="cz"><strong>Počítají se i týmy:</strong> lokální trial Mim ve velké nové zemi přinese náskok až ~3 dny; terénní test nebo firewall Dawn ubírá Mim dny nejvíce tam, kde už má miliony uživatelů.</span></li>
+          </ul>
+        </article>
+
+        <article id="worlds" class="prose-card">
+          <h2><span data-lang="en">6. Five named worlds &amp; the second way to win</span><span data-lang="cz">6. Pět pojmenovaných světů a druhá cesta k výhře</span></h2>
+          <p>
+            <span data-lang="en">About three weeks after a major turning point, your choice reshapes 2027 into one of five lasting worlds. Each world grants a passive edge, unlocks a repeatable <strong>World Project</strong> in R&amp;D (half price if you missed the turning point; repeatable after 24 days at +4 credits per repeat, except World of Red Tape whose project ends that world), offers a free <strong>World Trade</strong> paid out of the main race, and opens a <strong>World Goal</strong>.</span>
+            <span data-lang="cz">Zhruba tři týdny po zlomovém rozhodnutí přetvoří tvá volba rok 2027 do jednoho z pěti trvalých světů. Každý svět dává pasivní výhodu, odemyká opakovatelný <strong>Světový projekt</strong> v R&amp;D (za poloviční cenu, pokud jsi zlom minul; opakovatelný po 24 dnech s příplatkem +4 kredity, kromě Světa byrokracie, kde projekt svět ukončí), nabízí bezplatnou <strong>Světovou výměnu</strong> placenou z hlavního závodu a otevírá <strong>Světový cíl</strong>.</span>
+          </p>
+          <div class="rule-callout">
+            <strong><span data-lang="en">Second Way to Win:</span><span data-lang="cz">Druhá cesta k výhře:</span></strong>
+            <span data-lang="en">Complete your world’s goal, then hold its victory conditions for <strong>8 days in a row</strong> once you reach at least <strong>42% of the online world as Mim</strong> or <strong>70% Dawn Progress</strong>. Your rival warns you and strikes once three days later — keep enough margin to survive it.</span>
+            <span data-lang="cz">Splň cíl daného světa a pak udrž jeho vítěznou podmínku <strong>8 dní v řadě</strong> při alespoň <strong>42 % online světa (za Mim)</strong> nebo <strong>70 % postupu Dawn</strong>. Soupeř tě varuje a po třech dnech provede jeden protitah — drž si rezervu, abys ho ustál.</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th><span data-lang="en">Named World</span><span data-lang="cz">Svět</span></th>
+                  <th><span data-lang="en">Global Rule &amp; Passive Edge</span><span data-lang="cz">Pravidlo světa a pasivní výhoda</span></th>
+                  <th><span data-lang="en">World Project (Mim / Dawn)</span><span data-lang="cz">Světový projekt (Mim / Dawn)</span></th>
+                  <th><span data-lang="en">World Goal (Mim / Dawn)</span><span data-lang="cz">Cíl světa (Mim / Dawn)</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Viral World</strong></td>
+                  <td><span data-lang="en">Mim grows 8% faster; trials cost +1 credit. Edge: public show / hackathon ready twice as often.</span><span data-lang="cz">Mim roste o 8 % rychleji; trialy stojí +1 kredit. Výhoda: vysílání / hackathon je připraven 2× častěji.</span></td>
+                  <td><span data-lang="en">Remix Contest (12c) / Fact-Check Hotline (10c)</span><span data-lang="cz">Remix Contest (12 kr.) / Fact-Check Hotline (10 kr.)</span></td>
+                  <td><span data-lang="en">Interest ≥ 75 for 14d / Interest ≤ 50 for 10d</span><span data-lang="cz">Zájem ≥ 75 po 14 dní / Zájem ≤ 50 po 10 dní</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Trusting World</strong></td>
+                  <td><span data-lang="en">Mim trials cost −2 credits; Mim grows 3% slower. Edge: Mim teams finish 2d faster; Dawn tests cost −1 credit.</span><span data-lang="cz">Trialy Mim stojí −2 kr.; Mim roste o 3 % pomaleji. Výhoda: týmy Mim končí o 2 dny dřív; testy Dawn o 1 kr. levnější.</span></td>
+                  <td><span data-lang="en">Open House (10c) / Joint Safety Lab (11c)</span><span data-lang="cz">Open House (10 kr.) / Joint Safety Lab (11 kr.)</span></td>
+                  <td><span data-lang="en">Fear ≤ 20 for 18d / Finish 6 new field tests</span><span data-lang="cz">Strach ≤ 20 po 18 dní / Dokončit 6 nových testů</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Wary World</strong></td>
+                  <td><span data-lang="en">Mim grows 6% slower; trials cost −1 credit. Edge: this world’s project recharges in half the time.</span><span data-lang="cz">Mim roste o 6 % pomaleji; trialy −1 kr. Výhoda: projekt tohoto světa má poloviční cooldown.</span></td>
+                  <td><span data-lang="en">House Calls (7c) / Second Opinion Day (9c)</span><span data-lang="cz">House Calls (7 kr.) / Second Opinion Day (9 kr.)</span></td>
+                  <td><span data-lang="en">Buy 1 Trust upgrade / Fear ≥ 35 for 14d</span><span data-lang="cz">Koupit 1 Trust upgrade / Strach ≥ 35 po 14 dní</span></td>
+                </tr>
+                <tr>
+                  <td><strong>World of Red Tape</strong></td>
+                  <td><span data-lang="en">Mim trials cost +2 credits; Dawn −0.02/day. Edge: every finished team job pays +2 credits in fees.</span><span data-lang="cz">Trialy Mim +2 kr.; Dawn −0,02/den. Výhoda: každý dokončený tým vyplatí +2 kredity.</span></td>
+                  <td><span data-lang="en">Paperwork Amnesty (10c) / Express Permits (10c) — ends world</span><span data-lang="cz">Paperwork Amnesty (10 kr.) / Express Permits (10 kr.) — ukončí svět</span></td>
+                  <td><span data-lang="en">Finish 10 new trials / Hold 3 active firewalls for 7d</span><span data-lang="cz">Dokončit 10 nových trialů / Držet 3 firewally 7 dní</span></td>
+                </tr>
+                <tr>
+                  <td><strong>World of Open Science</strong></td>
+                  <td><span data-lang="en">Dawn gains +0.04/day; Mim trials −1 credit. Edge: open papers cut all R&amp;D upgrade costs by 2 credits.</span><span data-lang="cz">Dawn +0,04/den; trialy Mim −1 kr. Výhoda: otevřené studie zlevní všechna R&amp;D vylepšení o 2 kredity.</span></td>
+                  <td><span data-lang="en">Borrowed Breakthrough (10c) / Replication Week (12c)</span><span data-lang="cz">Borrowed Breakthrough (10 kr.) / Replication Week (12 kr.)</span></td>
+                  <td><span data-lang="en">Buy 1 Growth upgrade / Buy 1 Research upgrade</span><span data-lang="cz">Koupit 1 Growth upgrade / Koupit 1 Research upgrade</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article id="companies" class="prose-card">
+          <h2><span data-lang="en">7. Five companies, six scenarios, daily world &amp; 39 secrets</span><span data-lang="cz">7. Pět společností, šest scénářů, denní výzva a 39 tajemství</span></h2>
+          <p>
+            <span data-lang="en">Three companies are unlocked immediately; the final two unlock after your first and second finished solo matches. Every fictional company totals 15 trait points (Quality, Reach, Cheap, Compute, Trust) plus one signature rule per side.</span>
+            <span data-lang="cz">Tři společnosti jsou otevřené hned od začátku; zbylé dvě se odemknou po první a druhé dohrané sólo partii. Každá fiktivní společnost má v součtu přesně 15 bodů vlastností (Quality, Reach, Cheap, Compute, Trust) a jedno jedinečné pravidlo pro každou stranu.</span>
+          </p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th><span data-lang="en">Company</span><span data-lang="cz">Společnost</span></th>
+                  <th><span data-lang="en">Profile</span><span data-lang="cz">Profil</span></th>
+                  <th><span data-lang="en">Signature Rule (Mim)</span><span data-lang="cz">Speciální pravidlo (Mim)</span></th>
+                  <th><span data-lang="en">Signature Rule (Dawn)</span><span data-lang="cz">Speciální pravidlo (Dawn)</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Everychat</strong></td>
+                  <td><span data-lang="en">Everyone knows it. Not everyone trusts it.</span><span data-lang="cz">Zná ji každý, ale ne každý jí věří.</span></td>
+                  <td><span data-lang="en">Day 1: users in 3 of the largest countries.</span><span data-lang="cz">1. den: uživatelé ve 3 největších zemích.</span></td>
+                  <td><span data-lang="en">Each completed field test refunds 3 credits.</span><span data-lang="cz">Každý dokončený terénní test vrátí 3 kredity.</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Humanist</strong></td>
+                  <td><span data-lang="en">The experts’ pick. Pricey and little known.</span><span data-lang="cz">Volba odborníků. Drahá a méně známá.</span></td>
+                  <td><span data-lang="en">Upgrades never raise Fear.</span><span data-lang="cz">Vylepšení nikdy nezvyšují Strach.</span></td>
+                  <td><span data-lang="en">Every Public Safety upgrade also speeds up daily research.</span><span data-lang="cz">Každé vylepšení obrany zrychluje i denní výzkum.</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Axiom</strong></td>
+                  <td><span data-lang="en">Strong at math, with giant data centers.</span><span data-lang="cz">Silná v matematice, s obřími datovými centry.</span></td>
+                  <td><span data-lang="en">Unspent credits earn 3% interest each day.</span><span data-lang="cz">Neutracené kredity rostou o 3 % denně.</span></td>
+                  <td><span data-lang="en">Every Research upgrade speeds up the lab two-thirds more.</span><span data-lang="cz">Každé vylepšení výzkumu zrychlí laboratoř o dvě třetiny více.</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Openwell</strong></td>
+                  <td><span data-lang="en">Open and cheap. Others do it better.</span><span data-lang="cz">Otevřená a levná. Jiní ji dokážou překonat.</span></td>
+                  <td><span data-lang="en">Can spread even to unlinked countries.</span><span data-lang="cz">Může se šířit i do nepropojených zemí.</span></td>
+                  <td><span data-lang="en">Hackathons cost 2 credits (instead of 5) every 8 days (instead of 16).</span><span data-lang="cz">Hackathony stojí 2 kr. (místo 5) každých 8 dní (místo 16).</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Officium</strong></td>
+                  <td><span data-lang="en">Already built into office software.</span><span data-lang="cz">Už zabudovaná v kancelářském softwaru.</span></td>
+                  <td><span data-lang="en">Each Reach upgrade installs Mim in 1 more large country.</span><span data-lang="cz">Každý upgrade dosahu nainstaluje Mim v 1 další velké zemi.</span></td>
+                  <td><span data-lang="en">Each Testing upgrade tests 1 more large country.</span><span data-lang="cz">Každý upgrade testování otestuje 1 další velkou zemi.</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="margin:26px 0 10px;font-size:1.08rem;color:#fff;"><span data-lang="en">Six rule-changing scenarios</span><span data-lang="cz">Šest scénářů měnících pravidla</span></h3>
+          <ul class="manual-list">
+            <li><strong>Standard:</strong> <span data-lang="en">The classic rules (recommended for your first match).</span><span data-lang="cz">Klasická pravidla (doporučeno pro první partii).</span></li>
+            <li><strong>Grounded:</strong> <span data-lang="en">No field teams for either side — only R&amp;D, broadcasts, and stories decide.</span><span data-lang="cz">Žádné terénní týmy na obou stranách — rozhoduje jen R&amp;D, vysílání a zprávy.</span></li>
+            <li><strong>Nervous World:</strong> <span data-lang="en">Fear starts 30 points higher and keeps drifting up; scared people do not sign up.</span><span data-lang="cz">Strach začíná o 30 bodů výš a dál roste; vystrašení lidé se nepřihlašují.</span></li>
+            <li><strong>Loud Headlines:</strong> <span data-lang="en">Every answer to a story counts double, gains and losses alike.</span><span data-lang="cz">Každá odpověď na zprávu se počítá dvojnásobně — zisky i ztráty.</span></li>
+            <li><strong>Contract Work:</strong> <span data-lang="en">Daily income drops by two-thirds, but every finished team job pays 7 credits.</span><span data-lang="cz">Denní příjem klesne o dvě třetiny, ale každý dokončený tým vyplatí 7 kreditů.</span></li>
+            <li><strong>Late Start:</strong> <span data-lang="en">Playing as Mim, Dawn starts at 12% research; playing as Dawn, Mim starts with 20K users across 8 countries.</span><span data-lang="cz">Za Mim začíná Dawn s 12 % výzkumu; za Dawn začíná Mim s 20 tisíci uživateli v 8 zemích.</span></li>
+          </ul>
+          <p style="margin-top:14px;color:var(--soft);">
+            <span data-lang="en"><strong>Today’s World &amp; 39 Secrets:</strong> After your first finished match, Today’s World unlocks one shared daily seed for everyone. Solo matches also hide 39 intentional rumors and secret endings (including flawless-play and worst-play endings) — they never hijack an ordinary match by luck, and your Secrets collection gives clues for the ones you have not found yet.</span>
+            <span data-lang="cz"><strong>Today’s World a 39 tajemství:</strong> Po první dohrané partii se odemkne sdílená denní výzva Today’s World. V sólo hrách se skrývá také 39 záměrných tajemství a tajných konců (včetně perfektní i zcela pokažené hry) — nikdy nespouštějí náhodou a ve sbírce Secrets najdeš nápovědy k těm, která ti ještě chybí.</span>
+          </p>
+        </article>
+
+        <article id="faq" class="prose-card">
+          <h2><span data-lang="en">8. Help, saves &amp; frequently asked questions</span><span data-lang="cz">8. Nápověda, ukládání a časté dotazy (FAQ)</span></h2>
+          <details class="faq-item" open>
+            <summary><span data-lang="en">How do I get help inside the game while playing?</span><span data-lang="cz">Kde najdu nápovědu přímo během hraní?</span></summary>
+            <p><span data-lang="en">Tap the <strong>?</strong> icon in the top bar on Setup, Map, Country, R&amp;D, Press, or inside any Story bulletin (“How do I decide?”). You can also open the full How to Play manual anytime from the title screen or game menu, or replay the guided “Learn as Mim” practice.</span><span data-lang="cz">Klepni na ikonu <strong>?</strong> v horní liště na obrazovce nastavení, mapy, země, R&amp;D, Press nebo přímo v okně zprávy („How do I decide?“). Plný návod How to Play najdeš také kdykoli na úvodní obrazovce nebo v herním menu, stejně jako opakovatelný návod „Learn as Mim“.</span></p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-lang="en">What is included in the Free Demo vs. the Full Game?</span><span data-lang="cz">Co je v bezplatné ukázce a co v plné hře?</span></summary>
+            <p><span data-lang="en">The free browser demo on divergencegame.com and itch.io includes the complete Mim solo campaign across Easy, Normal, and Hard plus the guided tutorial. On mobile (iOS &amp; Android), the app downloads free with your first full match free on either side, followed by a single one-time unlock (no ads, no subscription) for unlimited Mim &amp; Dawn matches, all 6 scenarios, and Today’s World. On Steam (Windows), one purchase unlocks the full offline game with Steam Cloud saves.</span><span data-lang="cz">Bezplatná ukázka v prohlížeči na divergencegame.com a itch.io obsahuje celou sólo kampaň za Mim na všechny 3 obtížnosti i hratelný návod. Na mobilu (iOS a Android) je aplikace ke stažení zdarma včetně první celé partie za libovolnou stranu; jedno jednorázové odemčení (bez reklam a předplatného) otevře neomezené hraní za Mim i Dawn, všech 6 scénářů a Today’s World. Na Steamu (Windows) získáš plnou offline hru s podporou Steam Cloud.</span></p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-lang="en">How do saves, JSON backups, and Restore Purchase work?</span><span data-lang="cz">Jak funguje ukládání, záloha JSON a obnovení nákupu?</span></summary>
+            <p><span data-lang="en">Progress saves automatically on your device so you can close and resume paused anytime. From the in-game menu you can export or import a JSON backup file. On iOS and Android, tapping “Full Game” on the title screen also includes a “Restore purchase” button if you reinstall or switch devices on the same store account.</span><span data-lang="cz">Postup se ukládá automaticky v zařízení, takže můžeš kdykoli skončit a pokračovat v pozastavené partii. V herním menu lze kdykoli exportovat nebo importovat záložní JSON soubor. Na iOS a Androidu obsahuje okno „Full Game“ na titulní obrazovce i tlačítko „Restore purchase“ pro obnovení nákupu po přeinstalaci.</span></p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-lang="en">Does Divergence Dawn require an internet connection or an account?</span><span data-lang="cz">Vyžaduje Divergence Dawn internet nebo účet?</span></summary>
+            <p><span data-lang="en">No. Divergence Dawn plays 100% offline with zero accounts, zero advertising SDKs, and zero telemetry during gameplay. See our <a href="../privacy/">Privacy Policy</a> for full details.</span><span data-lang="cz">Ne. Divergence Dawn funguje 100% offline bez účtu, bez reklamních SDK a bez sledování během hry. Podrobnosti najdeš v <a href="../privacy/">Zásadách soukromí</a>.</span></p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-lang="en">Are Two-Player Duels available?</span><span data-lang="cz">Jsou dostupné duely pro dva hráče?</span></summary>
+            <p><span data-lang="en">Live two-player duels are currently in development for a future update. Today’s web demo and the initial v1.0 mobile and Steam releases focus on the complete solo experience.</span><span data-lang="cz">Živé duely pro dva hráče jsou ve vývoji pro budoucí aktualizaci. Současná webová ukázka i první vydání v1.0 pro mobily a Steam se soustředí na kompletní sólo zážitek.</span></p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-lang="en">Found a bug or want to send feedback?</span><span data-lang="cz">Našel jsi chybu nebo chceš poslat zpětnou vazbu?</span></summary>
+            <p><span data-lang="en">Visit our <a href="../support/">Support page</a> or write directly to <a href="mailto:alesp@azimgroup.cz">alesp@azimgroup.cz</a> with your device, browser/OS version, and what happened.</span><span data-lang="cz">Navštiv stránku <a href="../support/">Podpora</a> nebo napiš přímo na <a href="mailto:alesp@azimgroup.cz">alesp@azimgroup.cz</a> a uveď své zařízení, verzi systému/prohlížeče a popis situace.</span></p>
+          </details>
+          <p style="margin:20px 0 0;font-size:0.86rem;color:var(--muted);">
+            <span data-lang="en">A fictional game model, not a prediction.</span>
+            <span data-lang="cz">Fiktivní herní model, nikoli předpověď budoucnosti.</span>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="mini-footer">
+    <div class="wrap mini-footer-row">
+      <span>&copy; 2026 AZIM Games · AZIM TRADE CZ s.r.o. · <span data-lang="en">Prague</span><span data-lang="cz">Praha</span></span>
+      <span>
+        <a href="https://azimgame.com/">AZIM Games</a> ·
+        <a href="./"><span data-lang="en">Manual</span><span data-lang="cz">Manuál</span></a> ·
+        <a href="../support/"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a> ·
+        <a href="../privacy/"><span data-lang="en">Privacy</span><span data-lang="cz">Soukromí</span></a> ·
+        <a href="../terms/"><span data-lang="en">Terms</span><span data-lang="cz">Podmínky</span></a>
+      </span>
+    </div>
+  </footer>
+</body></html>
