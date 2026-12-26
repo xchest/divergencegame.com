@@ -3738,7 +3738,7 @@ function home(){
  ${lessonButton(!saved&&!session&&!finished())}
  ${btn('solo',ico('one')+(saved?'New Game':'Play Solo'),saved||session||lessonNew()&&!finished()?'alt':'primary')}
  ${btn('duel-soon',ico('two')+'Two-Player<span class="badge">Soon</span>','alt')}
- ${btn('full','<span class="fullgame"><b>Full Game · Wishlist on Steam</b><small>Dawn · Hard · 5 worlds · Today’s World ('+todayStamp()+')</small></span>','alt wide')}
+ ${btn('full','<span class="fullgame"><b>Full Game · Follow the release</b><small>Dawn · Hard · 5 worlds · Today’s World ('+todayStamp()+')</small></span>','alt wide')}
  ${last?btn('last-result',ico('graph',18)+'Last Result & Rematch','alt wide'):''}
  </div>
  <div class="under">${ico('clock',15)} ${saved?'Game opens paused.':'Real-time clock · pause & 1× to 4× speed'}</div>
@@ -3761,7 +3761,7 @@ function offerFull(why){
  const back=offerBack();
  pop('Divergence Dawn · Full Game',`${why?`<p>${why}</p>`:''}<ul class="offer"><li><b>Play as Dawn.</b> Finish a safer AI before Mim is everywhere.</li><li><b>Hard difficulty &amp; all 5 world shifts.</b> Unlock Trusting, Red Tape and Open Science worlds (6 ways to win).</li><li><b>Five more scenarios &amp; 39 hidden secrets.</b> Each scenario changes a core rule.</li><li><b>Today’s World (${todayStamp()}).</b> A shared daily seed for everyone.</li></ul>
  <p>Same crisis, different truth every run. One payment, no ads, 100% offline — coming soon to Steam, iOS and Android.</p>
- <div class="actions"><a class="btn primary wide" href="${SITE}" target="_blank" rel="noopener noreferrer">Wishlist on Steam · Follow the release</a>${btn(back,backText(back,'Keep playing the demo'),'alt wide')}</div>`,'Free demo');
+ <div class="actions"><a class="btn primary wide" href="${SITE}" target="_blank" rel="noopener noreferrer">Follow the release</a>${btn(back,backText(back,'Keep playing the demo'),'alt wide')}</div>`,'Free demo');
  modal.querySelector('.modalhead button').dataset.a=back
 }
 function teaseDuel(){
@@ -7513,7 +7513,7 @@ function encore(){
  if(online||s.bot!==foe(r))return '';
  const button=k=>btn('replay:'+k,`<b>${k===r?'Replay':'Switch to'} ${k==='M'?'Mim':'Dawn'}</b><span>${esc(place(s[k].site))}</span>`,'rematch '+k);
  return `<section class="encore"><h3>${bestLine()?`<b class="record">${bestLine()}</b> `:''}<span class="same">Same start · ${['Easy','Normal','Hard'][s.diff]}</span>${s.scene?' · '+sceneName(s):''}</h3>
- <div>${button(r)}${btn('full:dawn','<b>Switch to Dawn</b><span>'+ico('lock',13)+' Full game</span>','rematch H shut')}</div><p>Starting HQs${s[r].firm?', companies':''} and settings stay the same. Every run re-deals the evidence behind breaking headlines.</p>${btn('full','<span class="fullgame"><b>Wishlist Full Game on Steam</b><small>Dawn · Hard · all 5 worlds · 6 scenarios · Today’s World</small></span>','primary wide demo-cta')}
+ <div>${button(r)}${btn('full:dawn','<b>Switch to Dawn</b><span>'+ico('lock',13)+' Full game</span>','rematch H shut')}</div><p>Starting HQs${s[r].firm?', companies':''} and settings stay the same. Every run re-deals the evidence behind breaking headlines.</p>${btn('full','<span class="fullgame"><b>Full Game · Follow the release</b><small>Dawn · Hard · all 5 worlds · 6 scenarios · Today’s World</small></span>','primary wide demo-cta')}
  ${newFirm?`<p class="newfirm">New company open: <b>${firms[newFirm].name}</b>. ${esc(firms[newFirm].line)}</p>${btn('tryfirm','Play as '+firms[newFirm].name,'alt wide')}`:''}</section>`
 }
 // Every line names something recorded in this match. Older saves have no action log and skip those lines.
