@@ -8382,12 +8382,12 @@ function previewGlobe(){
       if(modal.open&&modal.contains(cv))close();
     };
   }
-  pop('3D Globe & Solar System · Full Game',`
+  pop('3D Globe · Full Game',`
     <div class="globe-preview">
       <section aria-labelledby="preview-title">
         <div class="seal">${ico('lock',24)}</div>
-        <h2 id="preview-title">3D Globe &amp; Solar System <span>· Full Game</span></h2>
-        <p>Explore all 234 nations in interactive 3D with Mapsynth terrain, Moon, satellites &amp; full Solar System — unlocked in the full game.</p>
+        <h2 id="preview-title">3D Globe <span>· Full Game</span></h2>
+        <p>Explore all 234 nations in interactive 3D with Mapsynth terrain, Moon and satellites — unlocked in the full game.</p>
         <a class="btn primary" href="${SITE}" target="_blank" rel="noopener noreferrer">Follow the release</a>
         <button type="button" class="btn alt" data-a="close">Return to 2D Map</button>
       </section>
@@ -8432,7 +8432,6 @@ function mapHTML(choose=false){
    <button type="button" data-orbit="sun" title="Fixed view · follow daylight">Sun</button>
    <button type="button" data-orbit="focus" title="Follow flights, Mim and story sites">Focus</button>
    <button type="button" data-clouds aria-pressed="true" title="Toggle cloud layer and shadows">Clouds</button>
-   <button type="button" data-system aria-pressed="false" title="Solar system · S">System</button>
   </div>
  ${btn('search',ico('search',17)+' Find country','search')}
  ${choose?'':btn('story-locate',ico('pin',20)+'<span>Story site</span>','story-flag','hidden')}
