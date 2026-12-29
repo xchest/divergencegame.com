@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-cz="Changelog a novinky — Divergence Dawn">Changelog — Divergence Dawn</title>
+  <meta name="description" content="Release notes for the free Divergence Dawn browser demo and development updates for the full game.">
+  <link rel="canonical" href="https://divergencegame.com/changelog/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Changelog — Divergence Dawn">
+  <meta property="og:description" content="Release notes for the free Divergence Dawn browser demo and development updates for the full game.">
+  <meta property="og:url" content="https://divergencegame.com/changelog/">
+  <meta property="og:image" content="https://divergencegame.com/assets/divergence-hero-cinema.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/divergence.v10.css">
+  <script src="../assets/i18n.v10.js" defer></script>
+  <script src="/assets/mereni.js" defer></script>
+</head>
+<body>
+  <header id="site-header" class="topbar-solid">
+    <div class="wrap nav-row">
+      <a class="brand" href="../">
+        <img src="../assets/favicon.svg" width="28" height="28" alt="">
+        <span>DIVERGENCE DAWN</span>
+      </a>
+      <a class="menu-toggle menu-fallback" href="#site-menu" aria-controls="site-menu">Menu</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-controls="site-menu" aria-expanded="false">Menu</button>
+      <nav class="nav-links" id="site-menu" aria-label="Main menu" data-label-cz="Hlavní navigace">
+        <a href="../"><span data-lang="en">Game</span><span data-lang="cz">Hra</span></a>
+        <a href="../manual/"><span data-lang="en">Manual</span><span data-lang="cz">Manuál</span></a>
+        <a href="./" class="active" aria-current="page"><span data-lang="en">Changelog</span><span data-lang="cz">Změny</span></a>
+        <a href="https://azimgame.com/">AZIM Games</a>
+        <a href="https://chronotowngame.com/">ChronoTown</a>
+        <a href="../support/"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a>
+        <a href="../privacy/"><span data-lang="en">Privacy</span><span data-lang="cz">Soukromí</span></a>
+        <a class="menu-fallback" href="#site-header">Close menu</a>
+        <div class="lang-switch" role="group" aria-label="Language" data-label-cz="Jazyk">
+          <button type="button" class="lang-btn is-active" data-set-lang="en" lang="en" aria-label="EN – English" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="cz" lang="cs" aria-label="CZ – Čeština" aria-pressed="false">CZ</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="wrap">
+        <p style="margin:0;opacity:0.7;font-size:0.86rem;"><a href="../">Divergence Dawn</a> / <span data-lang="en">Changelog</span><span data-lang="cz">Changelog</span></p>
+        <h1><span data-lang="en">Changelog</span><span data-lang="cz">Přehled změn</span></h1>
+        <p><span data-lang="en">Tracking updates to the free browser demo and development of the full game.</span><span data-lang="cz">Přehled aktualizací bezplatného prohlížečového dema a vývoje plné hry.</span></p>
+      </div>
+    </section>
+
+    <section style="padding:48px 0;">
+      <div class="wrap">
+        <article class="prose-card">
+          <h2><span data-lang="en">December 29, 2026 — Demo Setup &amp; Mobile Layout Fix</span><span data-lang="cz">29. prosince 2026 — Oprava úvodní obrazovky dema a zobrazení na mobilu</span></h2>
+          <ul>
+            <li><span data-lang="en"><strong>Fixed:</strong> On low-height embedded players (including itch.io iframes and compact laptop screens), the <strong>Start</strong> button could fall below the fold on the starting screen.</span><span data-lang="cz"><strong>Opraveno:</strong> Na nízkých vložených oknech (např. iframe na itch.io a kompaktní notebooky) se mohlo tlačítko <strong>Start</strong> dostat pod spodní okraj úvodní obrazovky.</span></li>
+            <li><span data-lang="en"><strong>Fixed:</strong> Separated the scrollable settings list from the dedicated <strong>Start</strong> footer bar so <strong>Start</strong> stays always visible and never overlaps the difficulty buttons on landscape phones (700–844 px wide).</span><span data-lang="cz"><strong>Opraveno:</strong> Nastavení se nyní posouvají odděleně nad samostatným pruhem s tlačítkem <strong>Start</strong>, takže <strong>Start</strong> zůstává viditelné a na mobilu na šířku (700–844 px) nikdy nepřekrývá tlačítka obtížnosti.</span></li>
+            <li><span data-lang="en"><strong>Updated:</strong> Synchronized the demo mirror at <a href="https://xchest.github.io/rozkol/" target="_blank" rel="noopener">xchest.github.io/rozkol</a> with the latest build.</span><span data-lang="cz"><strong>Aktualizováno:</strong> Zrcadlo dema na <a href="https://xchest.github.io/rozkol/" target="_blank" rel="noopener">xchest.github.io/rozkol</a> bylo sjednoceno s nejnovější verzí.</span></li>
+          </ul>
+          <p class="notify-note"><a href="../demo/"><span data-lang="en">Play the updated free demo →</span><span data-lang="cz">Hrát aktualizované demo zdarma →</span></a></p>
+        </article>
+
+        <article class="prose-card">
+          <h2><span data-lang="en">December 28, 2026 — Demo Scope Update &amp; 3D Globe Polish</span><span data-lang="cz">28. prosince 2026 — Zpřesnění rozsahu dema a vylepšení 3D glóbusu</span></h2>
+          <ul>
+            <li><span data-lang="en"><strong>Changed:</strong> Removed the experimental Solar System mode from the free demo so the demo focuses cleanly on the core Earth strategy loop. <em>(The interactive 3D Earth globe belongs to the full game; the free demo plays on the 2D strategy map.)</em></span><span data-lang="cz"><strong>Změněno:</strong> Experimentální režim Sluneční soustavy byl z bezplatného dema odstraněn, aby se demo soustředilo na hlavní strategii na Zemi. <em>(Interaktivní 3D glóbus Země patří do plné hry; bezplatné demo běží na 2D strategické mapě.)</em></span></li>
+            <li><span data-lang="en"><strong>Improved (Full Game):</strong> Rebuilt planetary surface scenes, added title-screen 3D preload, compressed high-resolution textures, and introduced adaptive GPU quality scaling for smoother performance across hardware.</span><span data-lang="cz"><strong>Vylepšeno (plná hra):</strong> Přepracovány scény povrchu planety, přidáno přednačítání 3D scény na titulní obrazovce, komprimované textury ve vysokém rozlišení a adaptivní řízení kvality podle výkonu GPU pro plynulejší chod.</span></li>
+          </ul>
+        </article>
+
+        <article class="prose-card">
+          <h2><span data-lang="en">December 27, 2026 — 3D Earth Upgrade</span><span data-lang="cz">27. prosince 2026 — Vylepšení 3D Země</span></h2>
+          <ul>
+            <li><span data-lang="en"><strong>Added (Full Game):</strong> Upgraded 3D Earth lighting, relief detail, and night city lights.</span><span data-lang="cz"><strong>Přidáno (plná hra):</strong> Vylepšené osvětlení 3D Země, detail reliéfu a noční světla měst.</span></li>
+            <li><span data-lang="en"><strong>Updated:</strong> Refreshed gameplay videos, mobile test builds, and the itch.io demo package.</span><span data-lang="cz"><strong>Aktualizováno:</strong> Obnovena herní videa, mobilní testovací buildy a balíček dema na itch.io.</span></li>
+          </ul>
+        </article>
+
+        <article class="prose-card">
+          <h2><span data-lang="en">December 26, 2026 — Store Copy &amp; UI Polish</span><span data-lang="cz">26. prosince 2026 — Úprava textů a rozhraní</span></h2>
+          <ul>
+            <li><span data-lang="en"><strong>Changed:</strong> Updated call-to-action wording to <em>“Follow the release”</em> across the title screen, demo modal, and websites.</span><span data-lang="cz"><strong>Změněno:</strong> Sjednoceny výzvy k akci na text <em>„Follow the release“</em> na titulní obrazovce, v dialogu dema i na webech.</span></li>
+            <li><span data-lang="en"><strong>Fixed:</strong> Minor UI and text issues across web and mobile builds.</span><span data-lang="cz"><strong>Opraveno:</strong> Drobné chyby v rozhraní a textech ve webových i mobilních buildech.</span></li>
+          </ul>
+        </article>
+
+        <p class="notify-note" style="margin-top:24px;">
+          <span data-lang="en">Found a bug? Tell us on <a href="https://azimgamescz.itch.io/divergence-dawn-demo" target="_blank" rel="noopener">itch.io</a>, <a href="https://www.reddit.com/r/AZIMGames/" target="_blank" rel="noopener">Reddit</a>, or <a href="../support/">Player Support</a>.</span>
+          <span data-lang="cz">Našli jste chybu? Dejte nám vědět na <a href="https://azimgamescz.itch.io/divergence-dawn-demo" target="_blank" rel="noopener">itch.io</a>, <a href="https://www.reddit.com/r/AZIMGames/" target="_blank" rel="noopener">Redditu</a> nebo přes <a href="../support/">podporu hráčů</a>.</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mini-footer">
+    <div class="wrap mini-footer-row">
+      <span>&copy; 2026 AZIM Games · AZIM TRADE CZ s.r.o. · <span data-lang="en">Prague</span><span data-lang="cz">Praha</span></span>
+      <span>
+        <a href="https://azimgame.com/">AZIM Games</a> ·
+        <a href="https://www.reddit.com/r/AZIMGames/" target="_blank" rel="noopener"><span data-lang="en">Forum</span><span data-lang="cz">Fórum</span></a> ·
+        <a href="https://discord.gg/WyZDdmP2F" target="_blank" rel="noopener">Discord</a> ·
+        <a href="https://www.youtube.com/@AZIMGamesCZ" target="_blank" rel="noopener">YouTube</a> ·
+        <a href="https://x.com/azimgamescz" target="_blank" rel="noopener">X</a> ·
+        <a href="https://bsky.app/profile/azimgamescz.bsky.social" target="_blank" rel="noopener">Bluesky</a> ·
+        <a href="https://www.instagram.com/azimgames.cz/" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.tiktok.com/@azimgamescz" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://azimgamescz.itch.io/" target="_blank" rel="noopener">itch.io</a> ·
+        <a href="https://azimgame.com/press/"><span data-lang="en">Press Kit</span><span data-lang="cz">Pro média</span></a> ·
+        <a href="../manual/"><span data-lang="en">Manual</span><span data-lang="cz">Manuál</span></a> ·
+        <a href="./"><span data-lang="en">Changelog</span><span data-lang="cz">Změny</span></a> ·
+        <a href="../support/"><span data-lang="en">Support</span><span data-lang="cz">Podpora</span></a> ·
+        <a href="../privacy/"><span data-lang="en">Privacy</span><span data-lang="cz">Soukromí</span></a> ·
+        <a href="../terms/"><span data-lang="en">Terms</span><span data-lang="cz">Podmínky</span></a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
