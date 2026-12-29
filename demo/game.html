@@ -2144,6 +2144,71 @@ body.learning #reading [data-a="read-hide"],body.learning #reading footer [data-
 @media(max-width:360px) and (min-height:601px){
  .choosemap .zoom button{min-width:44px;min-height:44px}
 }
+/* Fix Start button overflow on wide/short desktop & itch.io embed viewports */
+@media(min-width:700px) and (max-height:700px){
+ .setupbox{height:100dvh;max-height:100dvh;overflow:hidden}
+ .setupbox .setupbody{flex:1 1 auto;min-height:0;overflow:hidden;align-items:center;align-content:center;gap:clamp(16px,2.4vw,38px);padding-block:10px calc(10px + var(--low))}
+ .setupbox .choose{display:flex;flex-direction:column;min-height:0;max-height:100%;justify-content:center}
+ .setupbox .choosemap{flex:1 1 auto;min-height:150px;height:clamp(190px,calc(100dvh - 190px),460px);max-height:calc(100dvh - 175px)}
+ .setupbox .shortlist{flex:none;margin-top:8px}
+ .setupbox .config{display:flex;flex-direction:column;min-height:0;max-height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;align-self:center;padding-bottom:2px}
+ .setupbox .config>*{flex-shrink:0}
+ .setupbox #picked{padding-bottom:5px}
+ .setupbox #picked h2{font-size:clamp(20px,2.2vw,26px);line-height:1.15}
+ .setupbox .detail{font-size:13px;margin:1px 0 5px}
+ .setupbox .config p{font-size:13.5px;line-height:1.3;margin-block:3px}
+ .setupbox .options{margin:8px 0}
+ .setupbox #trade{min-height:0}
+ .setupbox .firmcard{padding:7px 11px;line-height:1.2}
+ .setupbox .firmcard b{font-size:16px}
+ .setupbox .firmcard>small:not(.own){margin:1px 0 4px;font-size:13px;line-height:1.2}
+ .setupbox .firmcard .traits{margin-top:4px}
+ .setupbox .firmcard .traits i{margin-bottom:15px}
+ .setupbox .firmcard .traits em{top:6px}
+ .setupbox .firmcard .own{margin:2px 0 0;font-size:13px;line-height:1.2}
+ .setupbox .opponent{margin-bottom:3px;font-size:14px}
+ .setupbox .difficulty{padding:3px}
+ .setupbox .difficulty button{min-height:38px;font-size:14px}
+ .setupbox .launchrow{position:sticky;bottom:0;z-index:4;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px;padding-bottom:2px;background:linear-gradient(180deg,#06132100 0%,#061321f2 10px,#061321 100%)}
+ .setupbox .launchrow .month{margin:0;flex:0 0 auto}
+ .setupbox .launchrow .month .link{padding-inline:10px;white-space:nowrap}
+ .setupbox .launchrow .launch{flex:1 1 130px;margin:0}
+ .setupbox .launchrow .primary{min-height:44px;padding:8px 14px;font-size:15px}
+}
+@media(min-width:700px) and (min-height:541px) and (max-height:700px){
+ .setupbox .bar{padding-block:calc(var(--top) + 6px) 6px}
+ .setupbox .intro{flex:none;margin:0 0 8px}
+ .setupbox .intro h1{font-size:clamp(24px,3vw,34px);line-height:1.08;margin:0}
+ .setupbox .choosemap{height:clamp(200px,calc(100dvh - 210px),460px);max-height:calc(100dvh - 195px)}
+ .setupbox .config{padding-left:clamp(18px,2.5vw,38px)}
+}
+@media(min-width:700px) and (min-height:641px) and (max-height:700px){
+ .setupbox .difficulty button,.setupbox .month .link{min-height:44px}
+}
+@media(max-width:699px) and (max-height:400px) and (orientation:landscape){
+ .setupbox{height:100dvh;max-height:100dvh;overflow:hidden}
+ .setupbox .setupbody{flex:1 1 auto;min-height:0;overflow:hidden}
+ .setupbox .config{display:flex;flex-direction:column;min-height:0;max-height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+ .setupbox .config>*{flex-shrink:0}
+ .setupbox .launchrow{position:sticky;bottom:0;z-index:4;margin-top:auto;padding-top:3px;padding-bottom:2px;background:linear-gradient(180deg,#06132100 0%,#061321f5 6px,#061321 100%);flex:none}
+}
+@media(max-width:699px) and (max-height:330px) and (orientation:landscape){
+ .setupbox .setupbody{padding-block:2px calc(3px + var(--low));gap:8px}
+ .setupbox #picked h2{font-size:17px;line-height:1.1}
+ .setupbox .detail{font-size:12px;margin:0}
+ .setupbox .config p{font-size:12px;line-height:1.15;margin-block:1px}
+ .setupbox .firmcard{padding:3px 6px}
+ .setupbox .firmcard .traits i{height:3px;margin-bottom:11px}
+ .setupbox .firmcard .traits em{top:4px}
+ .setupbox .firmcard .own{font-size:12px;line-height:1.1}
+ .setupbox .options{margin:2px 0}
+ .setupbox .opponent{margin-bottom:1px;font-size:13px}
+ .setupbox .difficulty{padding:2px}
+ .setupbox .difficulty button{min-height:30px;font-size:13px}
+ .setupbox .launchrow{padding-top:2px;padding-bottom:1px;gap:4px}
+ .setupbox .launchrow .month .link{min-height:32px;padding:2px 6px;font-size:12px}
+ .setupbox .launchrow .primary{min-height:36px;padding:4px 8px;font-size:13.5px}
+}
 </style>
 <style>
 .maptools .dimension{display:inline-flex;flex:none;border:1px solid #33586d;border-radius:8px;overflow:hidden;background:#04121edb}
