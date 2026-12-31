@@ -44,6 +44,11 @@ function napoj() {
     if (akce === 'start') { hraje = true; udalost('demo-start'); }
     else if (akce === 'resume') { hraje = true; udalost('demo-navrat'); }  // hra ma vlastni ulozenou partii
     else if (akce.startsWith('lesson:')) { hraje = true; udalost('demo-vyuka'); }
+    else if (akce === 'solo') udalost('demo-krok-solo');
+    else if (akce.startsWith('role:')) udalost('demo-krok-strana');
+    else if (akce === 'instructions') udalost('demo-navod');
+    else if (akce === 'duel-soon') udalost('demo-duel-zajem');
+    else if (akce === 'sources') udalost('demo-zdroje');
     else if (akce === 'full' || akce.startsWith('full:')) udalost('demo-zajem-plna-hra');
   }, true);
 }
